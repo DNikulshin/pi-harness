@@ -80,7 +80,7 @@
   },
   "devDependencies": {
     "@dnikulshin/harness": "0.2.0",
-    "@earendil-works/pi-coding-agent": "1.6.0",
+    "@earendil-works/pi-coding-agent": "1.6.1",
     "@types/node": "26.6.6",
     "prettier": "3.10.1",
     "typescript": "7.0.2"
