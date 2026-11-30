@@ -79,7 +79,7 @@
     "@earendil-works/pi-coding-agent": ">=1.6.0"
   },
   "devDependencies": {
-    "@dnikulshin/harness": "0.2.0",
+    "@dnikulshin/harness": "0.3.0",
     "@earendil-works/pi-coding-agent": "1.6.0",
     "@types/node": "26.6.6",
     "prettier": "3.10.1",
